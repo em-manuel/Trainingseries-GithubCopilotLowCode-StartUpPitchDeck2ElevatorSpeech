@@ -1,0 +1,33 @@
+COPILOT PROMPTS DOCUMENTATION
+==============================
+Agent: Claude Sonnet 4.5
+Project: Pitch Deck Elevation - Low Code Demo for Bima Labs Awesome Entrepreneurs Finalists
+
+PROMPT 1 (Initial Request):
+----------------------------
+Date: January 30, 2026
+
+Context:
+- Low code demo for Bima Labs Awesome Entrepreneurs Finalists
+- Document prompts in copilotprompts.txt file
+- Preference for Claude Sonnet 4.5 for prompt-to-code accuracy and reliability
+
+Environment Requirements:
+- Minimize dependencies
+- Use basic HTML, JS, CSS
+- Call Bootstrap (latest) for CSS and UI acceleration
+- App should run off the file (portable, no server required)
+
+Task:
+- Create a web app for entrepreneurs to summarize pitch deck into elevator speech
+- Consume PDF pitch deck as input
+- Output an elevator pitch summary
+- Single page website design
+- Use Bootstrap cards and sections for beautiful UI
+- Future features (not implemented yet): video, PowerPoint, RAG, idea rating
+
+Deliverables:
+- Single page web application
+- PDF upload and processing capability
+- Elevator pitch output generation
+- Beautiful Bootstrap-based UI with cards and sections
