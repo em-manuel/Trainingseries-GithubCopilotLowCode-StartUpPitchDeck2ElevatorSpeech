@@ -31,3 +31,30 @@ Deliverables:
 - PDF upload and processing capability
 - Elevator pitch output generation
 - Beautiful Bootstrap-based UI with cards and sections
+
+---
+
+PROMPT 2 (Structure Improvements & UX Enhancements):
+------------------------------------------------------
+Date: January 30, 2026
+
+Feedback: App works well right out of the box!
+
+Housekeeping Requirements:
+- Separate HTML, CSS, and JavaScript into individual files
+- Maintain portability within the folder
+- Use RELATIVE paths (not absolute) for portability
+- Better web app structure: index.html, styles.css, app.js
+
+UX Improvements:
+- After PDF selection, collapse/hide/disappear the upload button
+- Users might keep selecting PDF without realizing it appeared at bottom
+- Center the selected PDF information
+- Show clear "Generate Elevator Pitch" button after selection
+- Provide option to select another file
+- Goal: Improve both structure and UI/UX flow
+
+Implementation:
+- Created separate files: styles.css, app.js
+- Used relative paths for portability
+- Improved file selection flow with better visual feedback
